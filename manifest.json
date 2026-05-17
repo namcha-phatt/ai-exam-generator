@@ -1,0 +1,21 @@
+{
+  "name": "AI Exam Generator",
+  "short_name": "AI Exam",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#2563eb",
+  "description": "เว็บแอปฝึกข้อสอบราชการแบบ AI-powered",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
